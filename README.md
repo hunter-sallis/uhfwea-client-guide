@@ -2,7 +2,7 @@
 
 Vox Nova Publishing Administration client guide.
 
-Source data reviewed December 10, 2026; guide updated December 11, 2026. Revision 15.
+Source data reviewed December 10, 2026; guide updated December 11, 2026. Revision 16.
 
 Public deliverables only: the client guide PDF companion, and stream source audit. Internal research evidence is not included.
 
@@ -19,3 +19,5 @@ Simplified wording in all three key findings; paragraph layout retained.
 Removed the partnering steps dropdown and replaced the local answers form with the verified Vox Nova consultation Jotform, prefilled with known writer/artist details.
 
 Replaced the combined gap-usage section with the user-supplied per-million U.S. full-composition reference table and updated platform-count guidance.
+
+Revision 16 adds the DSP logos from the supplied Vox Nova reference and removes the catalog-link directory section from the guide. The old combined MLC-gap usage section remains removed.

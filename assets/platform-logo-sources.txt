@@ -3,3 +3,5 @@ Spotify, YouTube, SoundCloud, Audiomack: Simple Icons 13.21.0 (CC0), https://cdn
 Anghami: official website mask icon, https://cdnweb.anghami.com/web/assets/img/logos/favicons/mask-icon.svg
 Qobuz: official press kit, https://community.qobuz.com/press-fr/4zxtqbroaw6o3xmvcsfbwz9608u7z3 (Logo png noir, /s/QBZ_logo_black.png)
 Platform trademarks belong to their respective owners.
+
+Per-million table: service logos displayed from the user-supplied Vox-Nova-Publishing-Breakdown.PNG reference, using CSS clipping.
