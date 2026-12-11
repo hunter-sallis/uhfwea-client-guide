@@ -2,7 +2,7 @@
 
 Vox Nova Publishing Administration client guide.
 
-Source data reviewed December 10, 2026; guide updated December 11, 2026. Revision 12.
+Source data reviewed December 10, 2026; guide updated December 11, 2026. Revision 13.
 
 Public deliverables only: the client guide PDF companion, and stream source audit. Internal research evidence is not included.
 
@@ -13,3 +13,5 @@ Combined measured usage on MLC gap songs: approximately 1,582,876 across six pla
 Removed the standalone Spotify gap breakdown and SoundCloud registry review sections at the client’s request.
 
 Restored the previous paragraph layout for all three key findings.
+
+Simplified wording in all three key findings; paragraph layout retained.
